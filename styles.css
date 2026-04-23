@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6fb;
+    color: #1f2937;
+}
+
+.wrapper {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(16, 24, 40, 0.08);
+    padding: 24px;
+}
+
+.nav {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.nav a {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background: #e6ebf7;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.nav a.active {
+    background: #234a8f;
+    color: #ffffff;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+}
+
+p.sub {
+    margin: 0 0 22px;
+    color: #6b7280;
+}
+
+.form-row {
+    margin-bottom: 14px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cfd5e3;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #234a8f;
+}
+
+button {
+    border: 0;
+    border-radius: 8px;
+    background: #234a8f;
+    color: #ffffff;
+    padding: 10px 16px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b3b72;
+}
+
+.message {
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    border-radius: 8px;
+}
+
+.message.success {
+    background: #e8f7ed;
+    color: #116132;
+    border: 1px solid #9bd8af;
+}
+
+.message.error {
+    background: #fdeaea;
+    color: #931f1f;
+    border: 1px solid #f4b4b4;
+}
+
+.field-error {
+    margin-top: 4px;
+    color: #b11e1e;
+    font-size: 13px;
+}
+
+.filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+    align-items: flex-end;
+}
+
+.filter .field {
+    min-width: 220px;
+    flex: 1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #d8deea;
+    background: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #d8deea;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #f3f6fc;
+    font-weight: 700;
+}
+
+.muted {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+@media (max-width: 640px) {
+    .wrapper {
+        margin-top: 18px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .nav {
+        flex-direction: column;
+    }
+}
